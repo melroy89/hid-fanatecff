@@ -309,7 +309,8 @@ static struct class ftec_wheel_class = {
 };
 
 static const struct ftec_wheel wheels[] = {
-	//	{ CSL_STEERING_WHEEL_P1_V2_ID, "CSL Steering Wheel P1 V2", 0, 9 },
+	{ CSL_STEERING_WHEEL_P1_V2_ID, "CSL Steering Wheel P1 V2 / BMW",
+	  FTEC_WHEEL_SINGLE_MC, 1 },
 	{ CSL_ELITE_STEERING_WHEEL_WRC_ID, "CSL Elite Steering Wheel WRC",
 	  FTEC_WHEEL_SINGLE_MC, 1 },
 	//	{ CSL_ELITE_STEERING_WHEEL_MCLAREN_GT3_V2_ID,
